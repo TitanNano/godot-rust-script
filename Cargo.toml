@@ -20,7 +20,7 @@ darling = { version = "0.24" }
 proc-macro2 = "1.0"
 quote = "1"
 syn = "3"
-const-str = "0.5"
+const-str = "1"
 thiserror = "2"
 
 godot-rust-script-derive = { path = "derive" }
