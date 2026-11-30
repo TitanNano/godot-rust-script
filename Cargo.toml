@@ -16,12 +16,12 @@ godot-cell = ">=0.5.4"
 godot-bindings = ">=0.5.4"
 itertools = "0.10"
 rand = "0.10"
-darling = { version = "0.20" }
+darling = { version = "0.24" }
 proc-macro2 = "1.0"
 quote = "1"
-syn = "2"
+syn = "3"
 const-str = "0.5"
-thiserror = "1"
+thiserror = "2"
 
 godot-rust-script-derive = { path = "derive" }
 tests-scripts-lib = { path = "tests-scripts-lib" }

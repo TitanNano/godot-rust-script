@@ -651,10 +651,6 @@ fn compile_error(message: &str, tokens: impl ToTokens) -> TokenStream {
 fn extract_ident_from_type(impl_target: &syn::Type) -> Result<Ident, TokenStream> {
     match impl_target {
         Type::Array(_) => Err(compile_error("Arrays are not supported!", impl_target)),
-        Type::BareFn(_) => Err(compile_error(
-            "Bare functions are not supported!",
-            impl_target,
-        )),
         Type::Group(_) => Err(compile_error("Groups are not supported!", impl_target)),
         Type::ImplTrait(_) => Err(compile_error("Impl traits are not suppored!", impl_target)),
         Type::Infer(_) => Err(compile_error("Infer is not supported!", impl_target)),
